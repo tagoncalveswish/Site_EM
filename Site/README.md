@@ -58,7 +58,8 @@ Os contactos estão em vários sítios da página. Para os trocar todos de uma v
 | `email@example.com` | Email de contacto. |
 | `https://www.instagram.com/SUBSTITUIR` | Link da página de Instagram. |
 | `https://formspree.io/f/SUBSTITUIR` | Endereço do formulário no Formspree (ver abaixo). |
-| `https://UTILIZADOR.github.io/REPOSITORIO/` | Endereço final do site, depois de publicado (ver abaixo). |
+
+O endereço do site (`https://tagoncalveswish.github.io/Site_EM/`) já está preenchido. Só é preciso trocá-lo se o site passar a ter um domínio próprio.
 
 O link do Facebook já é o da página atual.
 
@@ -94,50 +95,20 @@ As três avaliações são reais e vêm da página de Facebook da easy mat, assi
 
 ## Publicar no GitHub Pages
 
-O GitHub Pages publica um repositório a partir da raiz, por isso o site precisa de um repositório próprio, separado do "Projeto EM".
+O site está no repositório [tagoncalveswish/Site_EM](https://github.com/tagoncalveswish/Site_EM), juntamente com as pastas Identidade & Marca e Mockup pdf do site. O workflow `.github/workflows/deploy-pages.yml` (na raiz do repositório) publica só esta pasta `Site` no GitHub Pages.
 
-### 1. Criar o repositório no GitHub e enviar os ficheiros
+Endereço do site: **https://tagoncalveswish.github.io/Site_EM/**
 
-1. Em [github.com](https://github.com), carregar em **+ → New repository**.
-2. Dar um nome ao repositório, por exemplo `easymat`. Escolher **Public** (o GitHub Pages gratuito exige repositório público) e **não** marcar a opção de criar README, .gitignore ou licença. Carregar em **Create repository**.
-3. No computador, copiar o conteúdo desta pasta (incluindo o ficheiro `.nojekyll`) para uma pasta nova **fora** do "Projeto EM", por exemplo `Desktop\easymat`.
-4. Abrir essa pasta nova no VS Code, abrir o terminal (**Terminal → Novo terminal**) e correr, trocando `UTILIZADOR` pelo seu nome de utilizador do GitHub:
+Configuração única no GitHub: no repositório, abrir **Settings → Pages** e, em **Build and deployment → Source**, escolher **GitHub Actions**.
 
-```bash
-git init
-git add .
-git commit -m "Primeira versão do site"
-git branch -M main
-git remote add origin https://github.com/UTILIZADOR/easymat.git
-git push -u origin main
-```
+Depois de publicar:
 
-### 2. Ativar o GitHub Pages
-
-1. No repositório, no GitHub, abrir **Settings → Pages**.
-2. Em **Build and deployment → Source**, escolher **Deploy from a branch**.
-3. Em **Branch**, escolher `main` e a pasta `/ (root)`. Carregar em **Save**.
-
-### 3. Obter o link final
-
-Passado um a dois minutos, o link aparece no topo da página **Settings → Pages**. Tem este formato:
-
-```
-https://UTILIZADOR.github.io/easymat/
-```
-
-Se o repositório se chamar exatamente `UTILIZADOR.github.io`, o site fica na raiz: `https://UTILIZADOR.github.io/`.
-
-Depois de ter o link:
-
-1. No `index.html`, substituir `https://UTILIZADOR.github.io/REPOSITORIO/` pelo link final (Ctrl+Shift+H).
-2. Enviar a alteração (ver a secção seguinte).
-3. Testar a pré-visualização de partilha no [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/).
-4. Testar os dados estruturados no [Teste de resultados avançados do Google](https://search.google.com/test/rich-results).
+1. Testar a pré-visualização de partilha no [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/).
+2. Testar os dados estruturados no [Teste de resultados avançados do Google](https://search.google.com/test/rich-results).
 
 ## Atualizar o site depois de publicado
 
-Na pasta do site (a que está ligada ao repositório `easymat`):
+Na pasta Site EM (a raiz do repositório), no terminal do VS Code:
 
 ```bash
 git add .
@@ -145,7 +116,7 @@ git commit -m "Descrever a alteração"
 git push
 ```
 
-O site atualiza-se sozinho um a dois minutos depois.
+Cada envio com alterações na pasta `Site` publica o site de novo. O progresso aparece no separador **Actions** do repositório, e o site atualiza-se um a dois minutos depois. Também é possível publicar à mão: **Actions → Publicar site no GitHub Pages → Run workflow**.
 
 ## Privacidade
 

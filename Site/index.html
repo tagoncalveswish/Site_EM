@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- EDITAR: título que aparece no separador do browser e no Google (até ~60 caracteres) -->
+  <title>easy mat | Explicações de Matemática no Algarve</title>
+  <!-- EDITAR: descrição que aparece no Google por baixo do título (até ~155 caracteres) -->
+  <meta name="description" content="Explicações de Matemática no Algarve, presenciais e online, do 5.º ao 12.º ano. Exames nacionais de Matemática A e MACS e prova final do 9.º ano.">
+  <meta name="theme-color" content="#0049AF">
+
+  <!-- EDITAR: depois de publicar, trocar "UTILIZADOR" e "REPOSITORIO" pelo endereço real do site
+       (aqui, em og:url, em og:image e nos dados estruturados mais abaixo) -->
+  <link rel="canonical" href="https://UTILIZADOR.github.io/REPOSITORIO/">
+
+  <!-- Pré-visualização quando o link é partilhado no Facebook, WhatsApp, etc. (Open Graph) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:site_name" content="easy mat">
+  <meta property="og:title" content="easy mat | Explicações de Matemática no Algarve">
+  <meta property="og:description" content="Matemática, mas easy. Explicações presenciais e online, do 5.º ao 12.º ano, com preparação para os exames nacionais de Matemática A e MACS e para a prova final do 9.º ano.">
+  <meta property="og:url" content="https://UTILIZADOR.github.io/REPOSITORIO/">
+  <meta property="og:image" content="https://UTILIZADOR.github.io/REPOSITORIO/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logótipo da easy mat, explicações de Matemática no Algarve">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Ícones do separador do browser e do ecrã principal do telemóvel -->
+  <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <!-- Tipos de letra (Google Fonts): Montserrat nos títulos, Inter no texto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@600;700&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+
+  <!-- Dados estruturados para o Google (schema.org).
+       EDITAR: telefone, email, Instagram e endereço do site. Se quiser mostrar a morada completa,
+       acrescentar "streetAddress", "postalCode" e "addressLocality" dentro de "address". -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["EducationalOrganization", "LocalBusiness"],
+    "name": "easy mat",
+    "description": "Explicações de Matemática presenciais e online no Algarve, do 5.º ao 12.º ano, com preparação para os exames nacionais de Matemática A e MACS e para a prova final do 9.º ano.",
+    "url": "https://UTILIZADOR.github.io/REPOSITORIO/",
+    "logo": "https://UTILIZADOR.github.io/REPOSITORIO/img/logo.png",
+    "image": "https://UTILIZADOR.github.io/REPOSITORIO/img/og-image.png",
+    "telephone": "+351XXXXXXXXX",
+    "email": "email@example.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressRegion": "Algarve",
+      "addressCountry": "PT"
+    },
+    "areaServed": {
+      "@type": "AdministrativeArea",
+      "name": "Algarve"
+    },
+    "sameAs": [
+      "https://www.facebook.com/explicacoes.matematica.armacao.de.pera.e.online",
+      "https://www.instagram.com/SUBSTITUIR"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+
+  <!-- Ícones usados no site (não é preciso editar) -->
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+    <symbol id="i-aluno" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-grupo" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-ecra" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></symbol>
+    <symbol id="i-mensagem" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+    <symbol id="i-telefone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+  </svg>
+
+  <!-- ===================== CABEÇALHO E MENU ===================== -->
+  <header class="cabecalho">
+    <div class="contentor cabecalho__barra">
+      <a class="marca" href="#inicio">
+        <!-- Símbolo da marca (img/simbolo.svg) e, à direita, o nome "easy mat" do logótipo (img/nome.svg) -->
+        <img class="marca__simbolo" src="img/simbolo.svg" alt="easy mat — início" width="43" height="40">
+        <img class="marca__nome" src="img/nome.svg" alt="" width="435" height="84">
+      </a>
+
+      <!-- EDITAR: links do Facebook e do Instagram (os mesmos do rodapé).
+           Os ícones aparecem a partir de 480 px de largura; nos telemóveis estreitos ficam só no rodapé. -->
+      <ul class="redes">
+        <li><a href="https://www.facebook.com/explicacoes.matematica.armacao.de.pera.e.online" target="_blank" rel="noopener" aria-label="Facebook da easy mat"><svg class="icone" aria-hidden="true"><use href="#i-facebook"/></svg></a></li>
+        <li><a href="https://www.instagram.com/SUBSTITUIR" target="_blank" rel="noopener" aria-label="Instagram da easy mat"><svg class="icone" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+      </ul>
+
+      <nav class="navegacao" aria-label="Menu principal">
+        <ul class="menu" id="menu">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#aulas-presenciais">Aulas Presenciais</a></li>
+          <li><a href="#aulas-online">Aulas Online</a></li>
+          <li><a href="#sobre-nos">Sobre Nós</a></li>
+          <li><a href="#avaliacoes">Avaliações</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <a class="botao botao--pequeno cabecalho__cta" href="#contacto" data-assunto="Aula experimental">Marcar aula</a>
+
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===================== 1. INÍCIO ===================== -->
+    <section class="heroi fundo-inicio" id="inicio" aria-labelledby="heroi-titulo">
+      <div class="contentor heroi__grelha">
+        <div class="heroi__texto">
+          <!-- EDITAR: textos da entrada do site -->
+          <p class="sobretitulo">Explicações de Matemática · <span class="sem-quebra">Algarve e online</span></p>
+          <h1 id="heroi-titulo">Matemática, <span class="destaque">mas easy</span></h1>
+          <p class="heroi__lead">A Matemática fica fácil quando é bem explicada. Acompanhamos cada aluno passo a passo e ensinamos métodos de estudo eficazes.</p>
+
+          <div class="heroi__acoes">
+            <a class="botao" href="#contacto" data-assunto="Aula experimental">Marcar aula experimental</a>
+            <a class="botao botao--contorno" href="#contacto" data-assunto="Inscrição nas aulas presenciais">Inscrever</a>
+          </div>
+
+          <ul class="heroi__pontos">
+            <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Aulas Presenciais e Online</li>
+            <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Do 5.º ao 12.º ano</li>
+            <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Exame Nacional de Matemática&nbsp;A, MACS e Prova Final do 9.º ano</li>
+          </ul>
+        </div>
+
+        <div class="heroi__logo">
+          <!-- EDITAR: logótipo. Para trocar, substituir o ficheiro img/logo.png por outro com o mesmo nome. -->
+          <img src="img/logo.png" alt="Logótipo easy mat: pirâmide azul com o nome easy mat" width="600" height="678" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 2. AULAS PRESENCIAIS ===================== -->
+    <section class="seccao seccao--linha aulas" id="aulas-presenciais" aria-labelledby="presenciais-titulo">
+      <div class="contentor aulas__grelha">
+        <div class="aulas__texto">
+          <!-- EDITAR: textos das aulas presenciais -->
+          <p class="sobretitulo">Aulas presenciais</p>
+          <h2 id="presenciais-titulo">Aulas de Matemática em <span class="sem-quebra">Armação de Pêra</span> (Silves)</h2>
+          <ul class="aulas__lista">
+            <li><span class="aulas__marca"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span>Grupos pequenos de alunos</li>
+            <li><span class="aulas__marca"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span>Preparação para testes e exames</li>
+            <li><span class="aulas__marca"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span>Ensino Básico: 5.º ao 9.º ano</li>
+            <li><span class="aulas__marca"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span>Ensino Secundário: 10.º ao 12.º ano (Matemática A e MACS)</li>
+          </ul>
+          <a class="botao" href="#contacto" data-assunto="Inscrição nas aulas presenciais">Inscrever</a>
+        </div>
+
+        <figure class="aulas__imagem">
+          <!-- EDITAR: fotografia da sala. Para trocar, substituir img/sala-aulas-presenciais.jpg
+               por outra fotografia vertical (proporção 3 × 4) com o mesmo nome. -->
+          <img src="img/sala-aulas-presenciais.jpg" alt="Sala de aulas da easy mat, com mesas brancas, cadeiras azuis, quadro branco e um televisor com o anúncio das explicações de Matemática" width="1200" height="1600" loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== 3. AULAS ONLINE ===================== -->
+    <section class="seccao seccao--clara aulas" id="aulas-online" aria-labelledby="online-titulo">
+      <div class="contentor aulas__grelha">
+        <div class="aulas__texto">
+          <!-- EDITAR: textos das aulas online -->
+          <p class="sobretitulo">Aulas online</p>
+          <h2 id="online-titulo">Aulas de Matemática Online</h2>
+          <ul class="aulas__lista">
+            <li><span class="aulas__marca"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span>Aulas Individuais</li>
+            <li><span class="aulas__marca"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span>Planos de Estudo Personalizados</li>
+            <li><span class="aulas__marca"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span>Preparação para testes e exames</li>
+            <li><span class="aulas__marca"><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg></span>Ensino Secundário: 10.º ao 12.º ano (Matemática A e MACS)</li>
+          </ul>
+          <a class="botao" href="#contacto" data-assunto="Aula experimental online">Marcar Aula Experimental</a>
+        </div>
+
+        <figure class="aulas__imagem aulas__imagem--ilustracao">
+          <!-- Ilustração de uma aula online, desenhada aqui mesmo (não é preciso editar).
+               Usa duas imagens da pasta img/: o logótipo (img/logo.png) no vídeo do explicador e
+               a fotografia img/aulas-online-aluno.jpg no vídeo do aluno (608 × 496 px).
+               Fotografia do aluno: Kampus Production, no Pexels (licença gratuita, pexels.com/photo/6829577),
+               recortada e com o fundo de madeira trocado pelo cinza-claro da secção Aulas Online (#F5F8FD).
+               Para pôr uma fotografia no lugar da ilustração toda, guardar a foto em img/, apagar todo o bloco <svg> … </svg>
+               e escrever no lugar dele, por exemplo:
+               <img src="img/aulas-online.jpg" alt="Descrição da fotografia" width="1200" height="850" loading="lazy"> -->
+          <svg viewBox="0 0 560 396" width="560" height="396" role="img" aria-label="Ilustração de uma aula online: quadro partilhado com o gráfico de uma função, o vídeo do explicador com o logótipo da easy mat e o vídeo de um aluno a sorrir para a câmara">
+            <defs>
+              <pattern id="quadricula-online" width="20" height="20" patternUnits="userSpaceOnUse">
+                <path d="M20 0H0V20" fill="none" stroke="#E8EEF6"/>
+              </pattern>
+              <clipPath id="video-aluno">
+                <rect x="392" y="200" width="152" height="124" rx="10"/>
+              </clipPath>
+            </defs>
+
+            <!-- Janela da videochamada -->
+            <rect width="560" height="396" fill="#FFFFFF"/>
+            <rect width="560" height="48" fill="#F5F8FD"/>
+            <rect y="340" width="560" height="56" fill="#F5F8FD"/>
+            <path d="M0 48.5H560M0 339.5H560" stroke="#DCE3EE"/>
+
+            <!-- Barra de cima: símbolo, nome da aula e "Em direto" -->
+            <g transform="translate(22 15) scale(0.0365)">
+              <path fill="#0049AF" fill-rule="evenodd" d="M262.94 4L267.06 4L523.04 364.1A9.5 9.5 0 0 1 519.15 378.29L268.85 489.09A9.5 9.5 0 0 1 261.15 489.09L10.85 378.29A9.5 9.5 0 0 1 6.96 364.1ZM29.18 365.62L252 52.18L252 464.26ZM500.82 365.62L278 52.18L278 464.26Z"/>
+            </g>
+            <text x="52" y="29" font-family="Montserrat, sans-serif" font-size="13" font-weight="600" fill="#0A1F44">Aula online · Matemática A</text>
+            <rect x="456" y="13" width="88" height="22" rx="11" fill="#E6F4EC"/>
+            <circle cx="470" cy="24" r="4" fill="#0F7F43"/>
+            <text x="480" y="28" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#0F7F43">Em direto</text>
+
+            <!-- Quadro partilhado com o gráfico de f(x) = x² − 6x + 8 -->
+            <rect x="16.5" y="64.5" width="363" height="259" rx="10" fill="url(#quadricula-online)" stroke="#DCE3EE"/>
+            <text x="36" y="98" font-family="Montserrat, sans-serif" font-size="16" font-weight="700" fill="#0A1F44">f(x) = x² − 6x + 8</text>
+            <g fill="none" stroke="#5B6475" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M38 256H262M256 251l6 5-6 5"/>
+              <path d="M56 314V112M51 118l5-6 5 6"/>
+            </g>
+            <path d="M164 120V310" stroke="#9DB9EA" stroke-width="1.5" stroke-dasharray="4 5"/>
+            <path d="M88.5 133.6Q164 450.4 239.5 133.6" fill="none" stroke="#0049AF" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="128" cy="256" r="5" fill="#FFFFFF" stroke="#0049AF" stroke-width="2.5"/>
+            <circle cx="200" cy="256" r="5" fill="#FFFFFF" stroke="#0049AF" stroke-width="2.5"/>
+            <circle cx="164" cy="292" r="5.5" fill="#0049AF"/>
+            <g font-family="Inter, sans-serif" font-weight="600" fill="#5B6475">
+              <text x="256" y="274" font-size="12" font-style="italic">x</text>
+              <text x="64" y="120" font-size="12" font-style="italic">y</text>
+              <text x="115" y="274" font-size="11">2</text>
+              <text x="206" y="274" font-size="11">4</text>
+              <text x="282" y="172" font-size="10" letter-spacing="1">ZEROS</text>
+              <text x="282" y="224" font-size="10" letter-spacing="1">VÉRTICE</text>
+            </g>
+            <g font-family="Inter, sans-serif" font-weight="600" fill="#0A1F44">
+              <text x="174" y="310" font-size="12">V</text>
+              <text x="282" y="190" font-size="13">x = 2 e x = 4</text>
+              <text x="282" y="242" font-size="13">V(3, −1)</text>
+            </g>
+
+            <!-- Vídeos do explicador (a falar, com o logótipo da easy mat em fundo branco) e do aluno (fotografia) -->
+            <rect x="392" y="64" width="152" height="124" rx="10" fill="#FFFFFF"/>
+            <image href="img/logo.png" x="434" y="72" width="68" height="77" preserveAspectRatio="xMidYMid meet"/>
+            <rect x="393.25" y="65.25" width="149.5" height="121.5" rx="8.75" fill="none" stroke="#0049AF" stroke-width="2.5"/>
+            <rect x="392" y="200" width="152" height="124" rx="10" fill="#EEF2F8"/>
+            <image href="img/aulas-online-aluno.jpg" x="392" y="200" width="152" height="124" preserveAspectRatio="xMidYMid slice" clip-path="url(#video-aluno)"/>
+            <rect x="392.5" y="200.5" width="151" height="123" rx="9.5" fill="none" stroke="#DCE3EE"/>
+            <g font-family="Inter, sans-serif" font-size="10.5" font-weight="600" fill="#FFFFFF">
+              <rect x="400" y="160" width="72" height="20" rx="10" fill="#0A1F44" fill-opacity="0.75"/>
+              <text x="409" y="174">Explicador</text>
+              <rect x="400" y="296" width="50" height="20" rx="10" fill="#0A1F44" fill-opacity="0.75"/>
+              <text x="409" y="310">Aluno</text>
+            </g>
+
+            <!-- Botões da chamada: participantes, partilhar ecrã, mensagens e desligar -->
+            <g fill="#FFFFFF" stroke="#DCE3EE">
+              <circle cx="210" cy="368" r="15"/>
+              <circle cx="252" cy="368" r="15"/>
+              <circle cx="294" cy="368" r="15"/>
+            </g>
+            <g fill="none" stroke="#0A1F44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <use href="#i-grupo" x="202" y="360" width="16" height="16"/>
+              <use href="#i-ecra" x="244" y="360" width="16" height="16"/>
+              <use href="#i-mensagem" x="286" y="360" width="16" height="16"/>
+            </g>
+            <rect x="320" y="354" width="44" height="28" rx="14" fill="#D92D20"/>
+            <use href="#i-telefone" x="334" y="360" width="16" height="16" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" transform="rotate(135 342 368)"/>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== 4. SOBRE NÓS ===================== -->
+    <section class="seccao seccao--escura" id="sobre-nos" aria-labelledby="sobre-titulo">
+      <div class="contentor sobre__grelha">
+        <!-- EDITAR: textos da secção Sobre Nós -->
+        <div class="sobre__titulo">
+          <p class="sobretitulo">Sobre Nós</p>
+          <h2 id="sobre-titulo">A Easy Mat é especialista no ensino de matemática para alunos de ensino básico e secundário em Portugal.</h2>
+        </div>
+
+        <div class="sobre__texto">
+          <p>Com <strong>mais de 15 anos de experiência e ótimos resultados</strong> no ensino de matemática.</p>
+          <p>Combinamos métodos de ensino tradicionais eficazes com métodos mais modernos e inovadores.</p>
+          <p>Entra em contacto connosco para saber mais sobre a Easy Mat e como podemos ajudar-te a melhorar bastante o desempenho a matemática.</p>
+          <a class="botao botao--claro" href="#contacto">Fale connosco</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. AVALIAÇÕES ===================== -->
+    <section class="seccao seccao--clara" id="avaliacoes" aria-labelledby="avaliacoes-titulo">
+      <div class="contentor">
+        <header class="seccao__cabecalho">
+          <p class="sobretitulo">Avaliações</p>
+          <h2 id="avaliacoes-titulo">O que dizem alunos e pais</h2>
+        </header>
+
+        <!-- EDITAR: avaliações reais da página de Facebook da easy mat.
+             Para acrescentar outra, copiar um bloco <figure> … </figure> inteiro e mudar o texto e a assinatura. -->
+        <div class="grelha grelha--3">
+          <figure class="testemunho">
+            <blockquote>
+              <p>«Adorei as explicações, foram muito completas e fáceis de entender. O ambiente do espaço era ótimo, super tranquilo e agradável. Recomendo muito.»</p>
+            </blockquote>
+            <figcaption class="testemunho__autor"><strong>Vicente L</strong><span>Aluno do 10.º ano, MACS</span></figcaption>
+          </figure>
+
+          <figure class="testemunho">
+            <blockquote>
+              <p>«Professor muito atencioso e com capacidade de ir ao encontro das dificuldades dos alunos. Mesmo sendo explicação online, conseguiu ajudar o meu filho a preparar-se para o exame de Matemática, com sucesso. Recomendo!»</p>
+            </blockquote>
+            <figcaption class="testemunho__autor"><strong>Sónia F</strong><span>Mãe de aluno do 9.º ano</span></figcaption>
+          </figure>
+
+          <figure class="testemunho">
+            <blockquote>
+              <p>«Professor dedicado e preocupado com as dificuldades dos seus alunos, ajudou-me bastante, recomendo!»</p>
+            </blockquote>
+            <figcaption class="testemunho__autor"><strong>Joana B</strong><span>Aluna do 12.º ano, Matemática A</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 6. CONTACTO ===================== -->
+    <section class="seccao fundo-inicio" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="contentor">
+        <header class="seccao__cabecalho">
+          <p class="sobretitulo">Contacto</p>
+          <h2 id="contacto-titulo">Fale connosco</h2>
+          <p class="seccao__intro">Marque uma aula experimental ou envie as suas dúvidas. Respondemos com a maior brevidade possível.</p>
+        </header>
+
+        <div class="contacto">
+          <!-- EDITAR: trocar "SUBSTITUIR" pelo código do formulário do Formspree (ver README) -->
+          <form class="cartao formulario" action="https://formspree.io/f/SUBSTITUIR" method="POST">
+            <h3 class="formulario__titulo">Envie-nos uma mensagem</h3>
+
+            <input type="hidden" name="_subject" value="Novo pedido pelo site easy mat">
+            <!-- Proteção contra spam: este campo fica escondido e deve ficar vazio -->
+            <div class="campo--oculto" aria-hidden="true">
+              <label for="f-gotcha">Não preencher</label>
+              <input id="f-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="campos-2">
+              <div class="campo">
+                <label for="f-nome">Nome</label>
+                <input id="f-nome" name="nome" type="text" autocomplete="name" required>
+              </div>
+              <div class="campo">
+                <label for="f-email">Email</label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required>
+              </div>
+            </div>
+
+            <div class="campos-2">
+              <div class="campo">
+                <label for="f-telefone">Telefone <span class="opcional">(opcional)</span></label>
+                <input id="f-telefone" name="telefone" type="tel" autocomplete="tel">
+              </div>
+              <div class="campo">
+                <label for="f-ano">Ano de escolaridade</label>
+                <select id="f-ano" name="ano">
+                  <option value="">Escolher…</option>
+                  <option>5.º ano</option>
+                  <option>6.º ano</option>
+                  <option>7.º ano</option>
+                  <option>8.º ano</option>
+                  <option>9.º ano</option>
+                  <option>10.º ano</option>
+                  <option>11.º ano</option>
+                  <option>12.º ano</option>
+                  <option>Outro</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="campo">
+              <label for="f-assunto">Assunto</label>
+              <select id="f-assunto" name="assunto">
+                <option value="Aula experimental" selected>Aula experimental</option>
+                <option value="Aula experimental online">Aula experimental online</option>
+                <option value="Inscrição nas aulas presenciais">Inscrição nas aulas presenciais</option>
+                <option value="Explicações regulares">Explicações regulares</option>
+                <option value="Preparação para exame">Preparação para exame</option>
+                <option value="Outro assunto">Outro assunto</option>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="f-mensagem">Mensagem</label>
+              <textarea id="f-mensagem" name="mensagem" rows="5" placeholder="Por exemplo: disciplina, principais dificuldades, horários preferidos…"></textarea>
+            </div>
+
+            <div class="formulario__rodape">
+              <div class="campo campo--check">
+                <input id="f-consentimento" name="consentimento" type="checkbox" value="Sim" required>
+                <label for="f-consentimento">Aceito que os meus dados sejam usados apenas para responder a este pedido.</label>
+              </div>
+              <button class="botao" type="submit">Enviar pedido</button>
+            </div>
+            <p class="formulario__estado" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="rodape">
+    <div class="contentor rodape__grelha">
+      <div>
+        <p class="rodape__marca">easy mat</p>
+        <p>Explicações de Matemática Presenciais no Algarve e Online.</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <p class="rodape__titulo">Navegação</p>
+        <ul class="rodape__lista">
+          <li><a href="#aulas-presenciais">Aulas presenciais</a></li>
+          <li><a href="#aulas-online">Aulas online</a></li>
+          <li><a href="#sobre-nos">Sobre nós</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="rodape__titulo">Contactos</p>
+        <!-- EDITAR: WhatsApp (o mesmo número do botão flutuante), email, Facebook e Instagram -->
+        <ul class="rodape__lista">
+          <li><a href="https://wa.me/351XXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:email@example.com">email@example.com</a></li>
+          <li><a href="https://www.facebook.com/explicacoes.matematica.armacao.de.pera.e.online" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.instagram.com/SUBSTITUIR" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="contentor rodape__base">
+      <p>© <span data-ano>2026</span> easy mat. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp. EDITAR: número (igual ao da secção Contacto) -->
+  <a class="whatsapp-flutuante" href="https://wa.me/351XXXXXXXXX?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20as%20explica%C3%A7%C3%B5es%20de%20Matem%C3%A1tica." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">
+    <svg class="icone" aria-hidden="true"><use href="#i-mensagem"/></svg>
+  </a>
+</body>
+</html>

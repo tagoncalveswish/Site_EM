@@ -56,12 +56,11 @@ Os contactos estão em vários sítios da página. Para os trocar todos de uma v
 | --- | --- |
 | `351XXXXXXXXX` | Número de telemóvel/WhatsApp com o indicativo 351, sem espaços nem "+". |
 | `email@example.com` | Email de contacto. |
-| `https://www.instagram.com/SUBSTITUIR` | Link da página de Instagram. |
 | `https://formspree.io/f/SUBSTITUIR` | Endereço do formulário no Formspree (ver abaixo). |
 
 O endereço do site (`https://tagoncalveswish.github.io/Site_EM/`) já está preenchido. Só é preciso trocá-lo se o site passar a ter um domínio próprio.
 
-O link do Facebook já é o da página atual.
+Os links do Facebook, do Instagram e do YouTube já são os das páginas atuais. Aparecem no cabeçalho (ícones), no rodapé e nos dados estruturados para o Google, no início do `index.html`.
 
 ## Trocar imagens
 

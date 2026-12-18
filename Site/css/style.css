@@ -19,8 +19,7 @@
   --contorno-campo: #8A94A6;/* Contorno dos campos do formulário */
   --dourado: #B8892D;       /* Acento de prestígio: só em pormenores sobre azul-noite */
   --texto-escuro: #C5D0E6;  /* Texto sobre azul-noite */
-  --whatsapp: #0F7F43;
-  --whatsapp-escuro: #0B6B38;
+  --verde: #0F7F43;         /* Mensagem de pedido enviado, no formulário */
   --branco: #FFFFFF;
 
   --f-titulos: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -1159,7 +1158,7 @@ a:hover {
 }
 
 .formulario__estado.ok {
-  color: var(--whatsapp);
+  color: var(--verde);
 }
 
 .formulario__estado.erro {
@@ -1168,7 +1167,7 @@ a:hover {
 
 /* ---------- Rodapé ---------- */
 .rodape {
-  padding: 3rem 0 6rem; /* espaço extra no fundo para o botão de WhatsApp */
+  padding: 3rem 0 2rem;
   background: var(--noite);
   color: var(--texto-escuro);
   font-size: 0.95rem;
@@ -1190,10 +1189,6 @@ a:hover {
 }
 
 @media (min-width: 768px) {
-  .rodape {
-    padding-bottom: 2rem;
-  }
-
   .rodape__grelha {
     grid-template-columns: 2fr 1fr 1fr;
   }
@@ -1234,60 +1229,6 @@ a:hover {
   margin: 0;
   padding-top: 1.25rem;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
-}
-
-/* ---------- Botão flutuante de WhatsApp ---------- */
-.whatsapp-flutuante {
-  position: fixed;
-  right: 1rem;
-  bottom: 1rem;
-  z-index: 40;
-  display: grid;
-  place-items: center;
-  width: 56px;
-  height: 56px;
-  border-radius: 50%;
-  background: var(--whatsapp);
-  color: var(--branco);
-  box-shadow: 0 6px 20px rgba(10, 31, 68, 0.25);
-  transition: transform 0.2s ease, background-color 0.2s ease;
-}
-
-.whatsapp-flutuante:hover {
-  background: var(--whatsapp-escuro);
-  color: var(--branco);
-  transform: translateY(-2px);
-}
-
-.whatsapp-flutuante .icone {
-  width: 28px;
-  height: 28px;
-}
-
-/* Com JavaScript, o botão só aparece depois de descer um pouco a página,
-   para não tapar os botões da entrada no telemóvel */
-.js .whatsapp-flutuante {
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(12px);
-  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s, background-color 0.2s ease;
-}
-
-.js .whatsapp-flutuante.visivel {
-  opacity: 1;
-  visibility: visible;
-  transform: none;
-}
-
-.js .whatsapp-flutuante.visivel:hover {
-  transform: translateY(-2px);
-}
-
-@media (min-width: 768px) {
-  .whatsapp-flutuante {
-    right: 1.5rem;
-    bottom: 1.5rem;
-  }
 }
 
 /* ---------- Menos animações para quem as desativou no sistema ---------- */

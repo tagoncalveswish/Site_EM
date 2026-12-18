@@ -54,7 +54,6 @@ Os contactos estão em vários sítios da página. Para os trocar todos de uma v
 
 | Procurar | Substituir por |
 | --- | --- |
-| `351XXXXXXXXX` | Número de telemóvel/WhatsApp com o indicativo 351, sem espaços nem "+". |
 | `email@example.com` | Email de contacto. |
 | `https://formspree.io/f/SUBSTITUIR` | Endereço do formulário no Formspree (ver abaixo). |
 
@@ -81,7 +80,7 @@ O formulário envia os pedidos para o seu email através do [Formspree](https://
 4. No `index.html`, substituir `https://formspree.io/f/SUBSTITUIR` por esse endereço.
 5. Depois de publicar o site, fazer um envio de teste. No primeiro envio, o Formspree pode pedir para confirmar o email.
 
-O plano gratuito tem um limite de envios por mês (consultar no site do Formspree). Enquanto o formulário não estiver configurado, o site mostra uma mensagem a sugerir o WhatsApp ou o email.
+O plano gratuito tem um limite de envios por mês (consultar no site do Formspree). Enquanto o formulário não estiver configurado, o site mostra uma mensagem a sugerir o contacto por email.
 
 ## Avaliações
 

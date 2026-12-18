@@ -60,15 +60,10 @@
     }
   }
 
-  /* ---------- Ao fazer scroll: sombra do cabeçalho e botão de WhatsApp ---------- */
-  var botaoWhatsapp = document.querySelector('.whatsapp-flutuante');
-
+  /* ---------- Ao fazer scroll: sombra do cabeçalho ---------- */
   var aoFazerScroll = function () {
     if (cabecalho) {
       cabecalho.classList.toggle('com-sombra', window.scrollY > 8);
-    }
-    if (botaoWhatsapp) {
-      botaoWhatsapp.classList.toggle('visivel', window.scrollY > 400);
     }
   };
   window.addEventListener('scroll', aoFazerScroll, { passive: true });
@@ -141,7 +136,7 @@
 
       // Enquanto o Formspree não estiver configurado (ver README), não tenta enviar
       if (formulario.getAttribute('action').indexOf('SUBSTITUIR') !== -1) {
-        mostrarEstado('O formulário ainda não está ativo. Entretanto, contacte-nos pelo WhatsApp ou por email.', 'erro');
+        mostrarEstado('O formulário ainda não está ativo. Entretanto, contacte-nos por email.', 'erro');
         return;
       }
 
@@ -162,7 +157,7 @@
           mostrarEstado('Obrigado! Recebemos o seu pedido e vamos responder brevemente.', 'ok');
         })
         .catch(function () {
-          mostrarEstado('Não foi possível enviar o pedido. Tente novamente ou contacte-nos pelo WhatsApp ou por email.', 'erro');
+          mostrarEstado('Não foi possível enviar o pedido. Tente novamente ou contacte-nos por email.', 'erro');
         })
         .then(function () {
           botaoEnviar.disabled = false;

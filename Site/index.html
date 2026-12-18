@@ -42,7 +42,7 @@
   <script src="js/main.js" defer></script>
 
   <!-- Dados estruturados para o Google (schema.org).
-       EDITAR: telefone, email, redes sociais e endereço do site. Se quiser mostrar a morada completa,
+       EDITAR: email, redes sociais e endereço do site. Se quiser mostrar a morada completa,
        acrescentar "streetAddress", "postalCode" e "addressLocality" dentro de "address". -->
   <script type="application/ld+json">
   {
@@ -53,7 +53,6 @@
     "url": "https://tagoncalveswish.github.io/Site_EM/",
     "logo": "https://tagoncalveswish.github.io/Site_EM/img/logo.png",
     "image": "https://tagoncalveswish.github.io/Site_EM/img/og-image.png",
-    "telephone": "+351XXXXXXXXX",
     "email": "email@example.com",
     "address": {
       "@type": "PostalAddress",
@@ -116,7 +115,7 @@
         </ul>
       </nav>
 
-      <a class="botao botao--pequeno cabecalho__cta" href="#contacto" data-assunto="Aula experimental">Marcar aula</a>
+      <a class="botao botao--pequeno cabecalho__cta" href="#contacto" data-assunto="Aula experimental online">Marcar aula</a>
 
       <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
         <span></span><span></span><span></span>
@@ -136,7 +135,7 @@
           <p class="heroi__lead">A Matemática fica fácil quando é bem explicada. Acompanhamos cada aluno passo a passo e ensinamos métodos de estudo eficazes.</p>
 
           <div class="heroi__acoes">
-            <a class="botao" href="#contacto" data-assunto="Aula experimental">Marcar aula experimental</a>
+            <a class="botao" href="#contacto" data-assunto="Aula experimental online">Marcar aula experimental</a>
             <a class="botao botao--contorno" href="#contacto" data-assunto="Inscrição nas aulas presenciais">Inscrever</a>
           </div>
 
@@ -396,18 +395,15 @@
             <div class="campo">
               <label for="f-assunto">Assunto</label>
               <select id="f-assunto" name="assunto">
-                <option value="Aula experimental" selected>Aula experimental</option>
-                <option value="Aula experimental online">Aula experimental online</option>
+                <option value="Aula experimental online" selected>Aula experimental online</option>
                 <option value="Inscrição nas aulas presenciais">Inscrição nas aulas presenciais</option>
-                <option value="Explicações regulares">Explicações regulares</option>
-                <option value="Preparação para exame">Preparação para exame</option>
                 <option value="Outro assunto">Outro assunto</option>
               </select>
             </div>
 
             <div class="campo">
               <label for="f-mensagem">Mensagem</label>
-              <textarea id="f-mensagem" name="mensagem" rows="5" placeholder="Por exemplo: disciplina, principais dificuldades, horários preferidos…"></textarea>
+              <textarea id="f-mensagem" name="mensagem" rows="5"></textarea>
             </div>
 
             <div class="formulario__rodape">
@@ -442,9 +438,8 @@
       </nav>
       <div>
         <p class="rodape__titulo">Contactos</p>
-        <!-- EDITAR: WhatsApp (o mesmo número do botão flutuante), email, Facebook, Instagram e YouTube -->
+        <!-- EDITAR: email, Facebook, Instagram e YouTube -->
         <ul class="rodape__lista">
-          <li><a href="https://wa.me/351XXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a></li>
           <li><a href="mailto:email@example.com">email@example.com</a></li>
           <li><a href="https://www.facebook.com/easy.mat.exp" target="_blank" rel="noopener">Facebook</a></li>
           <li><a href="https://www.instagram.com/easy.mat_/" target="_blank" rel="noopener">Instagram</a></li>
@@ -456,10 +451,5 @@
       <p>© <span data-ano>2026</span> easy mat. Todos os direitos reservados.</p>
     </div>
   </footer>
-
-  <!-- Botão flutuante de WhatsApp. EDITAR: número (igual ao da secção Contacto) -->
-  <a class="whatsapp-flutuante" href="https://wa.me/351XXXXXXXXX?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20as%20explica%C3%A7%C3%B5es%20de%20Matem%C3%A1tica." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">
-    <svg class="icone" aria-hidden="true"><use href="#i-mensagem"/></svg>
-  </a>
 </body>
 </html>

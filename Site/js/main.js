@@ -136,7 +136,7 @@
 
       // Enquanto o Formspree não estiver configurado (ver README), não tenta enviar
       if (formulario.getAttribute('action').indexOf('SUBSTITUIR') !== -1) {
-        mostrarEstado('O formulário ainda não está ativo. Entretanto, contacte-nos por email.', 'erro');
+        mostrarEstado('O formulário ainda não está ativo. Entretanto, contacte-nos pelo Facebook ou pelo Instagram.', 'erro');
         return;
       }
 
@@ -157,7 +157,7 @@
           mostrarEstado('Obrigado! Recebemos o seu pedido e vamos responder brevemente.', 'ok');
         })
         .catch(function () {
-          mostrarEstado('Não foi possível enviar o pedido. Tente novamente ou contacte-nos por email.', 'erro');
+          mostrarEstado('Não foi possível enviar o pedido. Tente novamente ou contacte-nos pelo Facebook ou pelo Instagram.', 'erro');
         })
         .then(function () {
           botaoEnviar.disabled = false;

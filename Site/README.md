@@ -50,12 +50,7 @@ Cuidados ao editar:
 
 ## Dados a substituir antes de publicar
 
-Os contactos estão em vários sítios da página. Para os trocar todos de uma vez, usar **Procurar e substituir em todos os ficheiros** (Ctrl+Shift+H) no VS Code:
-
-| Procurar | Substituir por |
-| --- | --- |
-| `email@example.com` | Email de contacto. |
-| `https://formspree.io/f/SUBSTITUIR` | Endereço do formulário no Formspree (ver abaixo). |
+Só falta o endereço do formulário: no `index.html`, trocar `https://formspree.io/f/SUBSTITUIR` pelo endereço do formulário no Formspree (ver abaixo).
 
 O endereço do site (`https://tagoncalveswish.github.io/Site_EM/`) já está preenchido. Só é preciso trocá-lo se o site passar a ter um domínio próprio.
 
@@ -80,7 +75,7 @@ O formulário envia os pedidos para o seu email através do [Formspree](https://
 4. No `index.html`, substituir `https://formspree.io/f/SUBSTITUIR` por esse endereço.
 5. Depois de publicar o site, fazer um envio de teste. No primeiro envio, o Formspree pode pedir para confirmar o email.
 
-O plano gratuito tem um limite de envios por mês (consultar no site do Formspree). Enquanto o formulário não estiver configurado, o site mostra uma mensagem a sugerir o contacto por email.
+O plano gratuito tem um limite de envios por mês (consultar no site do Formspree). Enquanto o formulário não estiver configurado, o site mostra uma mensagem a sugerir o contacto pelo Facebook ou pelo Instagram.
 
 ## Avaliações
 
